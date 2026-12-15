@@ -1,0 +1,18 @@
+lfeat_GCN_PubMed|python3 -u step110_link_feature_fid.py --backbone GCN --datasets PubMed --threads 2 --out experiments/frozen_tables3to6/lfeat --dump experiments/frozen_tables3to6/lfeat/per_seed --tag PubMed
+lfeat_GCN_Roman-empire|python3 -u step110_link_feature_fid.py --backbone GCN --datasets Roman-empire --threads 2 --out experiments/frozen_tables3to6/lfeat --dump experiments/frozen_tables3to6/lfeat/per_seed --tag Roman-empire
+lfeat_GCN_Amazon-ratings|python3 -u step110_link_feature_fid.py --backbone GCN --datasets Amazon-ratings --threads 2 --out experiments/frozen_tables3to6/lfeat --dump experiments/frozen_tables3to6/lfeat/per_seed --tag Amazon-ratings
+lfeat_SAGE_PubMed|python3 -u step110_link_feature_fid.py --backbone SAGE --datasets PubMed --threads 2 --out experiments/frozen_tables3to6/lfeat --dump experiments/frozen_tables3to6/lfeat/per_seed --tag PubMed
+lfeat_SAGE_Roman-empire|python3 -u step110_link_feature_fid.py --backbone SAGE --datasets Roman-empire --threads 2 --out experiments/frozen_tables3to6/lfeat --dump experiments/frozen_tables3to6/lfeat/per_seed --tag Roman-empire
+lfeat_SAGE_Amazon-ratings|python3 -u step110_link_feature_fid.py --backbone SAGE --datasets Amazon-ratings --threads 2 --out experiments/frozen_tables3to6/lfeat --dump experiments/frozen_tables3to6/lfeat/per_seed --tag Amazon-ratings
+lfeat_GAT_PubMed|python3 -u step110_link_feature_fid.py --backbone GAT --datasets PubMed --threads 2 --out experiments/frozen_tables3to6/lfeat --dump experiments/frozen_tables3to6/lfeat/per_seed --tag PubMed
+lfeat_GAT_Roman-empire|python3 -u step110_link_feature_fid.py --backbone GAT --datasets Roman-empire --threads 2 --out experiments/frozen_tables3to6/lfeat --dump experiments/frozen_tables3to6/lfeat/per_seed --tag Roman-empire
+lfeat_GAT_Amazon-ratings|python3 -u step110_link_feature_fid.py --backbone GAT --datasets Amazon-ratings --threads 2 --out experiments/frozen_tables3to6/lfeat --dump experiments/frozen_tables3to6/lfeat/per_seed --tag Amazon-ratings
+link_GCN_PubMed|python3 -u step110_link_fid.py --backbone GCN --datasets PubMed --out experiments/frozen_tables3to6/link --tag PubMed
+link_GCN_Roman-empire|python3 -u step110_link_fid.py --backbone GCN --datasets Roman-empire --out experiments/frozen_tables3to6/link --tag Roman-empire
+link_GCN_Amazon-ratings|python3 -u step110_link_fid.py --backbone GCN --datasets Amazon-ratings --out experiments/frozen_tables3to6/link --tag Amazon-ratings
+link_SAGE_PubMed|python3 -u step110_link_fid.py --backbone SAGE --datasets PubMed --out experiments/frozen_tables3to6/link --tag PubMed
+link_SAGE_Roman-empire|python3 -u step110_link_fid.py --backbone SAGE --datasets Roman-empire --out experiments/frozen_tables3to6/link --tag Roman-empire
+link_SAGE_Amazon-ratings|python3 -u step110_link_fid.py --backbone SAGE --datasets Amazon-ratings --out experiments/frozen_tables3to6/link --tag Amazon-ratings
+link_GAT_PubMed|python3 -u step110_link_fid.py --backbone GAT --datasets PubMed --out experiments/frozen_tables3to6/link --tag PubMed
+link_GAT_Roman-empire|python3 -u step110_link_fid.py --backbone GAT --datasets Roman-empire --out experiments/frozen_tables3to6/link --tag Roman-empire
+link_GAT_Amazon-ratings|python3 -u step110_link_fid.py --backbone GAT --datasets Amazon-ratings --out experiments/frozen_tables3to6/link --tag Amazon-ratings

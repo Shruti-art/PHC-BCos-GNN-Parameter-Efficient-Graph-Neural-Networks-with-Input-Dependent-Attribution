@@ -1,0 +1,150 @@
+d_train_s7|python3 -u step100d_stab_m10.py --dataset MUTAG --seed 7 --train
+d_train_s42|python3 -u step100d_stab_m10.py --dataset MUTAG --seed 42 --train
+d_train_s123|python3 -u step100d_stab_m10.py --dataset MUTAG --seed 123 --train
+d_train_s999|python3 -u step100d_stab_m10.py --dataset MUTAG --seed 999 --train
+d_train_s2024|python3 -u step100d_stab_m10.py --dataset MUTAG --seed 2024 --train
+d_train_s11|python3 -u step100d_stab_m10.py --dataset MUTAG --seed 11 --train
+d_train_s13|python3 -u step100d_stab_m10.py --dataset MUTAG --seed 13 --train
+d_train_s17|python3 -u step100d_stab_m10.py --dataset MUTAG --seed 17 --train
+d_train_s19|python3 -u step100d_stab_m10.py --dataset MUTAG --seed 19 --train
+d_train_s3407|python3 -u step100d_stab_m10.py --dataset MUTAG --seed 3407 --train
+b_BCOS_s7|python3 -u step100b_frozen_m10.py --dataset MUTAG --model BCOS --seed 7 --methods ours_frozen --tag oursfrozen
+b_BCOS_s42|python3 -u step100b_frozen_m10.py --dataset MUTAG --model BCOS --seed 42 --methods ours_frozen --tag oursfrozen
+b_BCOS_s123|python3 -u step100b_frozen_m10.py --dataset MUTAG --model BCOS --seed 123 --methods ours_frozen --tag oursfrozen
+b_BCOS_s999|python3 -u step100b_frozen_m10.py --dataset MUTAG --model BCOS --seed 999 --methods ours_frozen --tag oursfrozen
+b_BCOS_s2024|python3 -u step100b_frozen_m10.py --dataset MUTAG --model BCOS --seed 2024 --methods ours_frozen --tag oursfrozen
+b_BCOS_s11|python3 -u step100b_frozen_m10.py --dataset MUTAG --model BCOS --seed 11 --methods ours_frozen --tag oursfrozen
+b_BCOS_s13|python3 -u step100b_frozen_m10.py --dataset MUTAG --model BCOS --seed 13 --methods ours_frozen --tag oursfrozen
+b_BCOS_s17|python3 -u step100b_frozen_m10.py --dataset MUTAG --model BCOS --seed 17 --methods ours_frozen --tag oursfrozen
+b_BCOS_s19|python3 -u step100b_frozen_m10.py --dataset MUTAG --model BCOS --seed 19 --methods ours_frozen --tag oursfrozen
+b_BCOS_s3407|python3 -u step100b_frozen_m10.py --dataset MUTAG --model BCOS --seed 3407 --methods ours_frozen --tag oursfrozen
+b_PHC-BCOS_s7|python3 -u step100b_frozen_m10.py --dataset MUTAG --model PHC-BCOS --seed 7 --methods ours_frozen --tag oursfrozen
+b_PHC-BCOS_s42|python3 -u step100b_frozen_m10.py --dataset MUTAG --model PHC-BCOS --seed 42 --methods ours_frozen --tag oursfrozen
+b_PHC-BCOS_s123|python3 -u step100b_frozen_m10.py --dataset MUTAG --model PHC-BCOS --seed 123 --methods ours_frozen --tag oursfrozen
+b_PHC-BCOS_s999|python3 -u step100b_frozen_m10.py --dataset MUTAG --model PHC-BCOS --seed 999 --methods ours_frozen --tag oursfrozen
+b_PHC-BCOS_s2024|python3 -u step100b_frozen_m10.py --dataset MUTAG --model PHC-BCOS --seed 2024 --methods ours_frozen --tag oursfrozen
+b_PHC-BCOS_s11|python3 -u step100b_frozen_m10.py --dataset MUTAG --model PHC-BCOS --seed 11 --methods ours_frozen --tag oursfrozen
+b_PHC-BCOS_s13|python3 -u step100b_frozen_m10.py --dataset MUTAG --model PHC-BCOS --seed 13 --methods ours_frozen --tag oursfrozen
+b_PHC-BCOS_s17|python3 -u step100b_frozen_m10.py --dataset MUTAG --model PHC-BCOS --seed 17 --methods ours_frozen --tag oursfrozen
+b_PHC-BCOS_s19|python3 -u step100b_frozen_m10.py --dataset MUTAG --model PHC-BCOS --seed 19 --methods ours_frozen --tag oursfrozen
+b_PHC-BCOS_s3407|python3 -u step100b_frozen_m10.py --dataset MUTAG --model PHC-BCOS --seed 3407 --methods ours_frozen --tag oursfrozen
+c_Baseline_s7|python3 -u step100c_random_m10.py --dataset MUTAG --model Baseline --seed 7 --methods ours,random
+c_Baseline_s42|python3 -u step100c_random_m10.py --dataset MUTAG --model Baseline --seed 42 --methods ours,random
+c_Baseline_s123|python3 -u step100c_random_m10.py --dataset MUTAG --model Baseline --seed 123 --methods ours,random
+c_Baseline_s999|python3 -u step100c_random_m10.py --dataset MUTAG --model Baseline --seed 999 --methods ours,random
+c_Baseline_s2024|python3 -u step100c_random_m10.py --dataset MUTAG --model Baseline --seed 2024 --methods ours,random
+c_Baseline_s11|python3 -u step100c_random_m10.py --dataset MUTAG --model Baseline --seed 11 --methods ours,random
+c_Baseline_s13|python3 -u step100c_random_m10.py --dataset MUTAG --model Baseline --seed 13 --methods ours,random
+c_Baseline_s17|python3 -u step100c_random_m10.py --dataset MUTAG --model Baseline --seed 17 --methods ours,random
+c_Baseline_s19|python3 -u step100c_random_m10.py --dataset MUTAG --model Baseline --seed 19 --methods ours,random
+c_Baseline_s3407|python3 -u step100c_random_m10.py --dataset MUTAG --model Baseline --seed 3407 --methods ours,random
+c_BCOS_s7|python3 -u step100c_random_m10.py --dataset MUTAG --model BCOS --seed 7 --methods ours,random
+c_BCOS_s42|python3 -u step100c_random_m10.py --dataset MUTAG --model BCOS --seed 42 --methods ours,random
+c_BCOS_s123|python3 -u step100c_random_m10.py --dataset MUTAG --model BCOS --seed 123 --methods ours,random
+c_BCOS_s999|python3 -u step100c_random_m10.py --dataset MUTAG --model BCOS --seed 999 --methods ours,random
+c_BCOS_s2024|python3 -u step100c_random_m10.py --dataset MUTAG --model BCOS --seed 2024 --methods ours,random
+c_BCOS_s11|python3 -u step100c_random_m10.py --dataset MUTAG --model BCOS --seed 11 --methods ours,random
+c_BCOS_s13|python3 -u step100c_random_m10.py --dataset MUTAG --model BCOS --seed 13 --methods ours,random
+c_BCOS_s17|python3 -u step100c_random_m10.py --dataset MUTAG --model BCOS --seed 17 --methods ours,random
+c_BCOS_s19|python3 -u step100c_random_m10.py --dataset MUTAG --model BCOS --seed 19 --methods ours,random
+c_BCOS_s3407|python3 -u step100c_random_m10.py --dataset MUTAG --model BCOS --seed 3407 --methods ours,random
+c_PHC-BCOS_s7|python3 -u step100c_random_m10.py --dataset MUTAG --model PHC-BCOS --seed 7 --methods ours,random
+c_PHC-BCOS_s42|python3 -u step100c_random_m10.py --dataset MUTAG --model PHC-BCOS --seed 42 --methods ours,random
+c_PHC-BCOS_s123|python3 -u step100c_random_m10.py --dataset MUTAG --model PHC-BCOS --seed 123 --methods ours,random
+c_PHC-BCOS_s999|python3 -u step100c_random_m10.py --dataset MUTAG --model PHC-BCOS --seed 999 --methods ours,random
+c_PHC-BCOS_s2024|python3 -u step100c_random_m10.py --dataset MUTAG --model PHC-BCOS --seed 2024 --methods ours,random
+c_PHC-BCOS_s11|python3 -u step100c_random_m10.py --dataset MUTAG --model PHC-BCOS --seed 11 --methods ours,random
+c_PHC-BCOS_s13|python3 -u step100c_random_m10.py --dataset MUTAG --model PHC-BCOS --seed 13 --methods ours,random
+c_PHC-BCOS_s17|python3 -u step100c_random_m10.py --dataset MUTAG --model PHC-BCOS --seed 17 --methods ours,random
+c_PHC-BCOS_s19|python3 -u step100c_random_m10.py --dataset MUTAG --model PHC-BCOS --seed 19 --methods ours,random
+c_PHC-BCOS_s3407|python3 -u step100c_random_m10.py --dataset MUTAG --model PHC-BCOS --seed 3407 --methods ours,random
+a_PHC-BCOS_s7|python3 -u step100a_two_ds_m10.py --dataset MUTAG --model PHC-BCOS --seed 7
+a_PHC-BCOS_s42|python3 -u step100a_two_ds_m10.py --dataset MUTAG --model PHC-BCOS --seed 42
+a_PHC-BCOS_s123|python3 -u step100a_two_ds_m10.py --dataset MUTAG --model PHC-BCOS --seed 123
+a_PHC-BCOS_s999|python3 -u step100a_two_ds_m10.py --dataset MUTAG --model PHC-BCOS --seed 999
+a_PHC-BCOS_s2024|python3 -u step100a_two_ds_m10.py --dataset MUTAG --model PHC-BCOS --seed 2024
+a_PHC-BCOS_s11|python3 -u step100a_two_ds_m10.py --dataset MUTAG --model PHC-BCOS --seed 11
+a_PHC-BCOS_s13|python3 -u step100a_two_ds_m10.py --dataset MUTAG --model PHC-BCOS --seed 13
+a_PHC-BCOS_s17|python3 -u step100a_two_ds_m10.py --dataset MUTAG --model PHC-BCOS --seed 17
+a_PHC-BCOS_s19|python3 -u step100a_two_ds_m10.py --dataset MUTAG --model PHC-BCOS --seed 19
+a_PHC-BCOS_s3407|python3 -u step100a_two_ds_m10.py --dataset MUTAG --model PHC-BCOS --seed 3407
+a_BCOS_s7|python3 -u step100a_two_ds_m10.py --dataset MUTAG --model BCOS --seed 7
+a_BCOS_s42|python3 -u step100a_two_ds_m10.py --dataset MUTAG --model BCOS --seed 42
+a_BCOS_s123|python3 -u step100a_two_ds_m10.py --dataset MUTAG --model BCOS --seed 123
+a_BCOS_s999|python3 -u step100a_two_ds_m10.py --dataset MUTAG --model BCOS --seed 999
+a_BCOS_s2024|python3 -u step100a_two_ds_m10.py --dataset MUTAG --model BCOS --seed 2024
+a_BCOS_s11|python3 -u step100a_two_ds_m10.py --dataset MUTAG --model BCOS --seed 11
+a_BCOS_s13|python3 -u step100a_two_ds_m10.py --dataset MUTAG --model BCOS --seed 13
+a_BCOS_s17|python3 -u step100a_two_ds_m10.py --dataset MUTAG --model BCOS --seed 17
+a_BCOS_s19|python3 -u step100a_two_ds_m10.py --dataset MUTAG --model BCOS --seed 19
+a_BCOS_s3407|python3 -u step100a_two_ds_m10.py --dataset MUTAG --model BCOS --seed 3407
+a_Baseline_s7|python3 -u step100a_two_ds_m10.py --dataset MUTAG --model Baseline --seed 7
+a_Baseline_s42|python3 -u step100a_two_ds_m10.py --dataset MUTAG --model Baseline --seed 42
+a_Baseline_s123|python3 -u step100a_two_ds_m10.py --dataset MUTAG --model Baseline --seed 123
+a_Baseline_s999|python3 -u step100a_two_ds_m10.py --dataset MUTAG --model Baseline --seed 999
+a_Baseline_s2024|python3 -u step100a_two_ds_m10.py --dataset MUTAG --model Baseline --seed 2024
+a_Baseline_s11|python3 -u step100a_two_ds_m10.py --dataset MUTAG --model Baseline --seed 11
+a_Baseline_s13|python3 -u step100a_two_ds_m10.py --dataset MUTAG --model Baseline --seed 13
+a_Baseline_s17|python3 -u step100a_two_ds_m10.py --dataset MUTAG --model Baseline --seed 17
+a_Baseline_s19|python3 -u step100a_two_ds_m10.py --dataset MUTAG --model Baseline --seed 19
+a_Baseline_s3407|python3 -u step100a_two_ds_m10.py --dataset MUTAG --model Baseline --seed 3407
+d_s7_p0|python3 -u step100d_stab_m10.py --dataset MUTAG --seed 7 --part 0
+d_s42_p0|python3 -u step100d_stab_m10.py --dataset MUTAG --seed 42 --part 0
+d_s123_p0|python3 -u step100d_stab_m10.py --dataset MUTAG --seed 123 --part 0
+d_s999_p0|python3 -u step100d_stab_m10.py --dataset MUTAG --seed 999 --part 0
+d_s2024_p0|python3 -u step100d_stab_m10.py --dataset MUTAG --seed 2024 --part 0
+d_s11_p0|python3 -u step100d_stab_m10.py --dataset MUTAG --seed 11 --part 0
+d_s13_p0|python3 -u step100d_stab_m10.py --dataset MUTAG --seed 13 --part 0
+d_s17_p0|python3 -u step100d_stab_m10.py --dataset MUTAG --seed 17 --part 0
+d_s19_p0|python3 -u step100d_stab_m10.py --dataset MUTAG --seed 19 --part 0
+d_s3407_p0|python3 -u step100d_stab_m10.py --dataset MUTAG --seed 3407 --part 0
+d_s7_p1|python3 -u step100d_stab_m10.py --dataset MUTAG --seed 7 --part 1
+d_s42_p1|python3 -u step100d_stab_m10.py --dataset MUTAG --seed 42 --part 1
+d_s123_p1|python3 -u step100d_stab_m10.py --dataset MUTAG --seed 123 --part 1
+d_s999_p1|python3 -u step100d_stab_m10.py --dataset MUTAG --seed 999 --part 1
+d_s2024_p1|python3 -u step100d_stab_m10.py --dataset MUTAG --seed 2024 --part 1
+d_s11_p1|python3 -u step100d_stab_m10.py --dataset MUTAG --seed 11 --part 1
+d_s13_p1|python3 -u step100d_stab_m10.py --dataset MUTAG --seed 13 --part 1
+d_s17_p1|python3 -u step100d_stab_m10.py --dataset MUTAG --seed 17 --part 1
+d_s19_p1|python3 -u step100d_stab_m10.py --dataset MUTAG --seed 19 --part 1
+d_s3407_p1|python3 -u step100d_stab_m10.py --dataset MUTAG --seed 3407 --part 1
+d_s7_p2|python3 -u step100d_stab_m10.py --dataset MUTAG --seed 7 --part 2
+d_s42_p2|python3 -u step100d_stab_m10.py --dataset MUTAG --seed 42 --part 2
+d_s123_p2|python3 -u step100d_stab_m10.py --dataset MUTAG --seed 123 --part 2
+d_s999_p2|python3 -u step100d_stab_m10.py --dataset MUTAG --seed 999 --part 2
+d_s2024_p2|python3 -u step100d_stab_m10.py --dataset MUTAG --seed 2024 --part 2
+d_s11_p2|python3 -u step100d_stab_m10.py --dataset MUTAG --seed 11 --part 2
+d_s13_p2|python3 -u step100d_stab_m10.py --dataset MUTAG --seed 13 --part 2
+d_s17_p2|python3 -u step100d_stab_m10.py --dataset MUTAG --seed 17 --part 2
+d_s19_p2|python3 -u step100d_stab_m10.py --dataset MUTAG --seed 19 --part 2
+d_s3407_p2|python3 -u step100d_stab_m10.py --dataset MUTAG --seed 3407 --part 2
+e_s7_p0|python3 -u step100e_stabfrozen_m10.py --dataset MUTAG --seed 7 --part 0
+e_s42_p0|python3 -u step100e_stabfrozen_m10.py --dataset MUTAG --seed 42 --part 0
+e_s123_p0|python3 -u step100e_stabfrozen_m10.py --dataset MUTAG --seed 123 --part 0
+e_s999_p0|python3 -u step100e_stabfrozen_m10.py --dataset MUTAG --seed 999 --part 0
+e_s2024_p0|python3 -u step100e_stabfrozen_m10.py --dataset MUTAG --seed 2024 --part 0
+e_s11_p0|python3 -u step100e_stabfrozen_m10.py --dataset MUTAG --seed 11 --part 0
+e_s13_p0|python3 -u step100e_stabfrozen_m10.py --dataset MUTAG --seed 13 --part 0
+e_s17_p0|python3 -u step100e_stabfrozen_m10.py --dataset MUTAG --seed 17 --part 0
+e_s19_p0|python3 -u step100e_stabfrozen_m10.py --dataset MUTAG --seed 19 --part 0
+e_s3407_p0|python3 -u step100e_stabfrozen_m10.py --dataset MUTAG --seed 3407 --part 0
+e_s7_p1|python3 -u step100e_stabfrozen_m10.py --dataset MUTAG --seed 7 --part 1
+e_s42_p1|python3 -u step100e_stabfrozen_m10.py --dataset MUTAG --seed 42 --part 1
+e_s123_p1|python3 -u step100e_stabfrozen_m10.py --dataset MUTAG --seed 123 --part 1
+e_s999_p1|python3 -u step100e_stabfrozen_m10.py --dataset MUTAG --seed 999 --part 1
+e_s2024_p1|python3 -u step100e_stabfrozen_m10.py --dataset MUTAG --seed 2024 --part 1
+e_s11_p1|python3 -u step100e_stabfrozen_m10.py --dataset MUTAG --seed 11 --part 1
+e_s13_p1|python3 -u step100e_stabfrozen_m10.py --dataset MUTAG --seed 13 --part 1
+e_s17_p1|python3 -u step100e_stabfrozen_m10.py --dataset MUTAG --seed 17 --part 1
+e_s19_p1|python3 -u step100e_stabfrozen_m10.py --dataset MUTAG --seed 19 --part 1
+e_s3407_p1|python3 -u step100e_stabfrozen_m10.py --dataset MUTAG --seed 3407 --part 1
+e_s7_p2|python3 -u step100e_stabfrozen_m10.py --dataset MUTAG --seed 7 --part 2
+e_s42_p2|python3 -u step100e_stabfrozen_m10.py --dataset MUTAG --seed 42 --part 2
+e_s123_p2|python3 -u step100e_stabfrozen_m10.py --dataset MUTAG --seed 123 --part 2
+e_s999_p2|python3 -u step100e_stabfrozen_m10.py --dataset MUTAG --seed 999 --part 2
+e_s2024_p2|python3 -u step100e_stabfrozen_m10.py --dataset MUTAG --seed 2024 --part 2
+e_s11_p2|python3 -u step100e_stabfrozen_m10.py --dataset MUTAG --seed 11 --part 2
+e_s13_p2|python3 -u step100e_stabfrozen_m10.py --dataset MUTAG --seed 13 --part 2
+e_s17_p2|python3 -u step100e_stabfrozen_m10.py --dataset MUTAG --seed 17 --part 2
+e_s19_p2|python3 -u step100e_stabfrozen_m10.py --dataset MUTAG --seed 19 --part 2
+e_s3407_p2|python3 -u step100e_stabfrozen_m10.py --dataset MUTAG --seed 3407 --part 2

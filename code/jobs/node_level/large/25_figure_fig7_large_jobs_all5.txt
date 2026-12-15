@@ -1,0 +1,2 @@
+A_flickr|python3 -u $PHC_ROOT/experiments/fig7_large/scripts/fig7_scores.py --dataset flickr
+A_arxiv|python3 -u $PHC_ROOT/experiments/fig7_large/scripts/fig7_scores.py --dataset arxiv

@@ -1,0 +1,2 @@
+A_collab|python3 -u $PHC_ROOT/experiments/fig7_large/scripts/fig7_scores.py --dataset collab
+A_ddi|python3 -u $PHC_ROOT/experiments/fig7_large/scripts/fig7_scores.py --dataset ddi

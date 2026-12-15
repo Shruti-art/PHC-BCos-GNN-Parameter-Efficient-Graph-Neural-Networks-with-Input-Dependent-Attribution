@@ -1,0 +1,5 @@
+train_MUTAG_s42|python3 -u step82_stability_v3.py --dataset MUTAG --seed 42 --train
+train_MUTAG_s7|python3 -u step82_stability_v3.py --dataset MUTAG --seed 7 --train
+train_MUTAG_s123|python3 -u step82_stability_v3.py --dataset MUTAG --seed 123 --train
+train_MUTAG_s999|python3 -u step82_stability_v3.py --dataset MUTAG --seed 999 --train
+train_MUTAG_s2024|python3 -u step82_stability_v3.py --dataset MUTAG --seed 2024 --train

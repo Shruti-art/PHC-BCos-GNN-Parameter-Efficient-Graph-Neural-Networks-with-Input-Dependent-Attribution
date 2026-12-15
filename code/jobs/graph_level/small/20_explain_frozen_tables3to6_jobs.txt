@@ -1,0 +1,15 @@
+graph_GCN_MUTAG|python3 -u step110_graph_fid.py --backbone GCN --datasets MUTAG --explainers ours --out experiments/frozen_tables3to6/graph --tag MUTAG
+gfeat_GCN_MUTAG|python3 -u step110_graph_feature_fid.py --backbone GCN --datasets MUTAG --threads 2 --out experiments/frozen_tables3to6/gfeat --dump experiments/frozen_tables3to6/gfeat/per_seed --tag MUTAG
+graph_GCN_PROTEINS|python3 -u step110_graph_fid.py --backbone GCN --datasets PROTEINS --explainers ours --out experiments/frozen_tables3to6/graph --tag PROTEINS
+gfeat_GCN_PROTEINS|python3 -u step110_graph_feature_fid.py --backbone GCN --datasets PROTEINS --threads 2 --out experiments/frozen_tables3to6/gfeat --dump experiments/frozen_tables3to6/gfeat/per_seed --tag PROTEINS
+graph_SAGE_MUTAG|python3 -u step110_graph_fid.py --backbone SAGE --datasets MUTAG --explainers ours --out experiments/frozen_tables3to6/graph --tag MUTAG
+gfeat_SAGE_MUTAG|python3 -u step110_graph_feature_fid.py --backbone SAGE --datasets MUTAG --threads 2 --out experiments/frozen_tables3to6/gfeat --dump experiments/frozen_tables3to6/gfeat/per_seed --tag MUTAG
+graph_SAGE_PROTEINS|python3 -u step110_graph_fid.py --backbone SAGE --datasets PROTEINS --explainers ours --out experiments/frozen_tables3to6/graph --tag PROTEINS
+gfeat_SAGE_PROTEINS|python3 -u step110_graph_feature_fid.py --backbone SAGE --datasets PROTEINS --threads 2 --out experiments/frozen_tables3to6/gfeat --dump experiments/frozen_tables3to6/gfeat/per_seed --tag PROTEINS
+graph_GAT_MUTAG|python3 -u step110_graph_fid.py --backbone GAT --datasets MUTAG --explainers ours --out experiments/frozen_tables3to6/graph --tag MUTAG
+gfeat_GAT_MUTAG|python3 -u step110_graph_feature_fid.py --backbone GAT --datasets MUTAG --threads 2 --out experiments/frozen_tables3to6/gfeat --dump experiments/frozen_tables3to6/gfeat/per_seed --tag MUTAG
+graph_GAT_PROTEINS|python3 -u step110_graph_fid.py --backbone GAT --datasets PROTEINS --explainers ours --out experiments/frozen_tables3to6/graph --tag PROTEINS
+gfeat_GAT_PROTEINS|python3 -u step110_graph_feature_fid.py --backbone GAT --datasets PROTEINS --threads 2 --out experiments/frozen_tables3to6/gfeat --dump experiments/frozen_tables3to6/gfeat/per_seed --tag PROTEINS
+gsub_GCN|python3 -u step110_graph_subgraph_fid.py --backbone GCN --threads 2 --out experiments/frozen_tables3to6/gsub --dump experiments/frozen_tables3to6/gsub/per_seed
+gsub_SAGE|python3 -u step110_graph_subgraph_fid.py --backbone SAGE --threads 2 --out experiments/frozen_tables3to6/gsub --dump experiments/frozen_tables3to6/gsub/per_seed
+gsub_GAT|python3 -u step110_graph_subgraph_fid.py --backbone GAT --threads 2 --out experiments/frozen_tables3to6/gsub --dump experiments/frozen_tables3to6/gsub/per_seed

@@ -1,0 +1,3 @@
+final_GCN|python3 -u step68_ogbn_arxiv.py --stage final --backbone GCN --device cuda
+final_SAGE|python3 -u step68_ogbn_arxiv.py --stage final --backbone SAGE --device cuda
+final_GAT|python3 -u step68_ogbn_arxiv.py --stage final --backbone GAT --device cuda

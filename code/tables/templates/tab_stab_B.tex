@@ -1,0 +1,37 @@
+\begin{table*}[!t]
+\centering
+\caption{Reliability of the explanation on the perturbed input (PHC-BCos GCN, same graphs as Table~\ref{tab:stabA}).
+Fid$^{+}$ is measured on the clean graph and on the graph after 10\% edge removal, 10\% edge addition and $0.1\sigma$ feature noise
+(higher is more faithful). Completeness error $|\sum\phi-f_c|/|f_c|$ is reported for methods that return additive contributions
+(lower is better). Flips is the share of graphs whose predicted class changes.}
+\label{tab:stabB}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{ll cccc cc c}
+\toprule
+ & & \multicolumn{4}{c}{\textbf{Fid$^{+}$}} & \multicolumn{2}{c}{\textbf{Completeness error}} & \\
+\cmidrule(lr){3-6}\cmidrule(lr){7-8}
+\textbf{Dataset} & \textbf{Explainer} & clean & removal 10\% & addition 10\% & noise $0.1\sigma$ & clean & perturbed & \textbf{Flips (\%)} \\
+\midrule
+\multirow{8}{*}{ogbg-molhiv}
+ & \textbf{Ours} & & & & & & & \\
+ & Saliency & & & & & -- & -- & \\
+ & IG & & & & & & & \\
+ & GNNExplainer & & & & & -- & -- & \\
+ & PGExplainer & & & & & -- & -- & \\
+ & IDEA & & & & & -- & -- & \\
+ & GraphSHAP-IQ & & & & & -- & -- & \\
+ & SubgraphX & & & & & -- & -- & \\
+\midrule
+\multirow{8}{*}{MUTAG}
+ & \textbf{Ours} & & & & & & & \\
+ & Saliency & & & & & -- & -- & \\
+ & IG & & & & & & & \\
+ & GNNExplainer & & & & & -- & -- & \\
+ & PGExplainer & & & & & -- & -- & \\
+ & IDEA & & & & & -- & -- & \\
+ & GraphSHAP-IQ & & & & & -- & -- & \\
+ & SubgraphX & & & & & -- & -- & \\
+\bottomrule
+\end{tabular}}
+\end{table*}

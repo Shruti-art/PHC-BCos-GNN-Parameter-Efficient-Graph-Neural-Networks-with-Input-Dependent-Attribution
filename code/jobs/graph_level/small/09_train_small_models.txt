@@ -1,0 +1,3 @@
+train_graph_gcn|cd $PHC_ROOT/small_benchmarks/Graph-classification && python3 -u Backbone-graph/gcn-graph.py
+train_graph_sage|cd $PHC_ROOT/small_benchmarks/Graph-classification && python3 -u Backbone-graph/graphSAGE1.py
+train_graph_gat|cd $PHC_ROOT/small_benchmarks/Graph-classification && python3 -u Backbone-graph/gat-graph.py

@@ -1,0 +1,35 @@
+\begin{table*}[!t]
+\centering
+\caption{Performance, size, faithfulness, robustness and explanation cost with a GCN backbone on ogbg-molhiv
+and MUTAG (graph classification). Post-hoc explainers explain the Baseline GCN; B-cos and PHC-BCos are explained
+by their own linear map. Fid$^{+}$ and the robustness scores are higher-is-better; Fid$^{-}$ and completeness
+error is lower-is-better; it is $|\sum_e\phi_e-\Delta|/|\Delta|$, with $\Delta$ the change of the logit when all edges are removed. Robustness compares the explanation before and after dropping 10\% of the edges.
+Explain is the time per molecule.}
+\label{tab:two_ds}
+\footnotesize
+\setlength{\tabcolsep}{2.6pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{ll cc ccc cc c | cc ccc cc c}
+\toprule
+ & & \multicolumn{8}{c|}{\textbf{ogbg-molhiv}} & \multicolumn{8}{c}{\textbf{MUTAG}} \\
+ & & & & \multicolumn{3}{c}{Faithfulness} & \multicolumn{2}{c}{Robustness} & &
+     & & \multicolumn{3}{c}{Faithfulness} & \multicolumn{2}{c}{Robustness} & \\
+\cmidrule(lr){5-7}\cmidrule(lr){8-9}\cmidrule(lr){13-15}\cmidrule(lr){16-17}
+\textbf{Explainer} & \textbf{Model} & AUC & Params & Fid$^{+}\uparrow$ & Fid$^{-}\downarrow$ & Compl.$\downarrow$
+  & $\rho\uparrow$ & Jacc.$\uparrow$ & ms
+  & AUC & Params & Fid$^{+}\uparrow$ & Fid$^{-}\downarrow$ & Compl.$\downarrow$ & $\rho\uparrow$ & Jacc.$\uparrow$ & ms \\
+ & & & (K) & & & & & & & & (K) & & & & & & \\
+\midrule
+Saliency      & Baseline GCN & & 50.2 & & &  & & & & & 5.1 & & &  & & & \\
+IG            & Baseline GCN & & 50.2 & & &     & & & & & 5.1 & & &     & & & \\
+GNNExplainer  & Baseline GCN & & 50.2 & & &  & & & & & 5.1 & & &  & & & \\
+PGExplainer   & Baseline GCN & & 50.2 & & &  & & & & & 5.1 & & &  & & & \\
+IDEA          & Baseline GCN & & 50.2 & & &  & & & & & 5.1 & & &  & & & \\
+GraphSHAP-IQ  & Baseline GCN & & 50.2 & & &     & & & & & 5.1 & & &     & & & \\
+SubgraphX     & Baseline GCN & & 50.2 & & &  & & & & & 5.1 & & &  & & & \\
+\midrule
+Ours          & B-cos GCN    & & 49.9 & & & & & & & & 9.0 & & & & & & \\
+\textbf{Ours} & \textbf{PHC-BCos GCN} & & \textbf{25.3} & & & & & & & & \textbf{3.5} & & & & & & \\
+\bottomrule
+\end{tabular}}
+\end{table*}

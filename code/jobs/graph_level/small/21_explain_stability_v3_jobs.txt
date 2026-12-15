@@ -1,0 +1,15 @@
+MUTAG_s42_p0|python3 -u step82_stability_v3.py --dataset MUTAG --seed 42 --part 0
+MUTAG_s7_p0|python3 -u step82_stability_v3.py --dataset MUTAG --seed 7 --part 0
+MUTAG_s123_p0|python3 -u step82_stability_v3.py --dataset MUTAG --seed 123 --part 0
+MUTAG_s999_p0|python3 -u step82_stability_v3.py --dataset MUTAG --seed 999 --part 0
+MUTAG_s2024_p0|python3 -u step82_stability_v3.py --dataset MUTAG --seed 2024 --part 0
+MUTAG_s42_p1|python3 -u step82_stability_v3.py --dataset MUTAG --seed 42 --part 1
+MUTAG_s7_p1|python3 -u step82_stability_v3.py --dataset MUTAG --seed 7 --part 1
+MUTAG_s123_p1|python3 -u step82_stability_v3.py --dataset MUTAG --seed 123 --part 1
+MUTAG_s999_p1|python3 -u step82_stability_v3.py --dataset MUTAG --seed 999 --part 1
+MUTAG_s2024_p1|python3 -u step82_stability_v3.py --dataset MUTAG --seed 2024 --part 1
+MUTAG_s42_p2|python3 -u step82_stability_v3.py --dataset MUTAG --seed 42 --part 2
+MUTAG_s7_p2|python3 -u step82_stability_v3.py --dataset MUTAG --seed 7 --part 2
+MUTAG_s123_p2|python3 -u step82_stability_v3.py --dataset MUTAG --seed 123 --part 2
+MUTAG_s999_p2|python3 -u step82_stability_v3.py --dataset MUTAG --seed 999 --part 2
+MUTAG_s2024_p2|python3 -u step82_stability_v3.py --dataset MUTAG --seed 2024 --part 2

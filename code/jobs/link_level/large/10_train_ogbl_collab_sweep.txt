@@ -1,0 +1,3 @@
+sweep_GCN|python3 -u step69_ogbl_collab.py --stage sweep --backbone GCN --device cuda
+sweep_SAGE|python3 -u step69_ogbl_collab.py --stage sweep --backbone SAGE --device cuda
+sweep_GAT|python3 -u step69_ogbl_collab.py --stage sweep --backbone GAT --device cuda

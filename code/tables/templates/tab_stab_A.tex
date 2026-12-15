@@ -1,0 +1,39 @@
+\begin{table*}[!t]
+\centering
+\caption{Stability of explanations under graph perturbations, noisy node features and different neighbourhood densities
+(PHC-BCos GCN; every explainer explains the same model on the same 30 test graphs per seed, five seeds).
+Each value is the Spearman correlation between the explanation of the clean and of the perturbed graph (higher is more stable).
+Edge removal lowers and edge addition raises the neighbourhood density; feature noise is scaled by the standard deviation of each
+input dimension (for ogbg-molhiv, of the atom embedding). Natural density groups the test graphs by mean degree, and $r$ is the rank
+correlation between mean degree and stability (close to 0: independent of density). Graphs whose prediction changes are excluded.}
+\label{tab:stabA}
+\footnotesize\setlength{\tabcolsep}{2.6pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{ll ccc ccc ccc ccc c}
+\toprule
+ & & \multicolumn{3}{c}{\textbf{Edge removal}} & \multicolumn{3}{c}{\textbf{Edge addition}} & \multicolumn{3}{c}{\textbf{Feature noise}} & \multicolumn{3}{c}{\textbf{Natural density}} & \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}\cmidrule(lr){9-11}\cmidrule(lr){12-14}
+\textbf{Dataset} & \textbf{Explainer} & 5\% & 10\% & 20\% & 5\% & 10\% & 20\% & $0.05\sigma$ & $0.1\sigma$ & $0.2\sigma$ & low & mid & high & $r$ \\
+\midrule
+\multirow{8}{*}{ogbg-molhiv}
+ & \textbf{Ours} & & & & & & & & & & & & & \\
+ & Saliency & & & & & & & & & & & & & \\
+ & IG & & & & & & & & & & & & & \\
+ & GNNExplainer & & & & & & & & & & & & & \\
+ & PGExplainer & & & & & & & & & & & & & \\
+ & IDEA & & & & & & & & & & & & & \\
+ & GraphSHAP-IQ & & & & & & & & & & & & & \\
+ & SubgraphX & & & & & & & & & & & & & \\
+\midrule
+\multirow{8}{*}{MUTAG}
+ & \textbf{Ours} & & & & & & & & & & & & & \\
+ & Saliency & & & & & & & & & & & & & \\
+ & IG & & & & & & & & & & & & & \\
+ & GNNExplainer & & & & & & & & & & & & & \\
+ & PGExplainer & & & & & & & & & & & & & \\
+ & IDEA & & & & & & & & & & & & & \\
+ & GraphSHAP-IQ & & & & & & & & & & & & & \\
+ & SubgraphX & & & & & & & & & & & & & \\
+\bottomrule
+\end{tabular}}
+\end{table*}

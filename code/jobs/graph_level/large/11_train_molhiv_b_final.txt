@@ -1,0 +1,3 @@
+final_GCN|cd $PHC_ROOT/additional-eval/ogbg-level && python3 -u ogbg_experiments.py --stage final --backbone GCN
+final_GAT|cd $PHC_ROOT/additional-eval/ogbg-level && python3 -u ogbg_experiments.py --stage final --backbone GAT
+final_GraphSAGE|cd $PHC_ROOT/additional-eval/ogbg-level && python3 -u ogbg_experiments.py --stage final --backbone GraphSAGE

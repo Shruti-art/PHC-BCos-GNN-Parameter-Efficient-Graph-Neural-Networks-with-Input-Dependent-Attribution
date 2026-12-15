@@ -1,0 +1,12 @@
+sweep_GCN_p0|python3 -u step88_flickr.py --stage sweep --backbone GCN --part 0/4 --device cuda --threads 2
+sweep_GCN_p1|python3 -u step88_flickr.py --stage sweep --backbone GCN --part 1/4 --device cuda --threads 2
+sweep_GCN_p2|python3 -u step88_flickr.py --stage sweep --backbone GCN --part 2/4 --device cuda --threads 2
+sweep_GCN_p3|python3 -u step88_flickr.py --stage sweep --backbone GCN --part 3/4 --device cuda --threads 2
+sweep_SAGE_p0|python3 -u step88_flickr.py --stage sweep --backbone SAGE --part 0/4 --device cuda --threads 2
+sweep_SAGE_p1|python3 -u step88_flickr.py --stage sweep --backbone SAGE --part 1/4 --device cuda --threads 2
+sweep_SAGE_p2|python3 -u step88_flickr.py --stage sweep --backbone SAGE --part 2/4 --device cuda --threads 2
+sweep_SAGE_p3|python3 -u step88_flickr.py --stage sweep --backbone SAGE --part 3/4 --device cuda --threads 2
+sweep_GAT_p0|python3 -u step88_flickr.py --stage sweep --backbone GAT --part 0/4 --device cuda --threads 2
+sweep_GAT_p1|python3 -u step88_flickr.py --stage sweep --backbone GAT --part 1/4 --device cuda --threads 2
+sweep_GAT_p2|python3 -u step88_flickr.py --stage sweep --backbone GAT --part 2/4 --device cuda --threads 2
+sweep_GAT_p3|python3 -u step88_flickr.py --stage sweep --backbone GAT --part 3/4 --device cuda --threads 2

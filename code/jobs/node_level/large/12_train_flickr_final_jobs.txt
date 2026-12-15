@@ -1,0 +1,6 @@
+final_GCN_p0|python3 -u step88_flickr.py --stage final --backbone GCN --part 0/2 --device cuda --threads 2
+final_GCN_p1|python3 -u step88_flickr.py --stage final --backbone GCN --part 1/2 --device cuda --threads 2
+final_SAGE_p0|python3 -u step88_flickr.py --stage final --backbone SAGE --part 0/2 --device cuda --threads 2
+final_SAGE_p1|python3 -u step88_flickr.py --stage final --backbone SAGE --part 1/2 --device cuda --threads 2
+final_GAT_p0|python3 -u step88_flickr.py --stage final --backbone GAT --part 0/2 --device cuda --threads 2
+final_GAT_p1|python3 -u step88_flickr.py --stage final --backbone GAT --part 1/2 --device cuda --threads 2

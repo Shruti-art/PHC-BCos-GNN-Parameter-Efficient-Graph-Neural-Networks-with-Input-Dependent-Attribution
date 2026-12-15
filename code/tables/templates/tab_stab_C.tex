@@ -1,0 +1,17 @@
+\begin{table}[!t]
+\centering
+\caption{Stability of the model's own attribution ($w\,\partial f/\partial w$) for the four GCN variants (Spearman, 10\% edge removal,
+10\% edge addition, $0.1\sigma$ noise), its dependence on mean degree ($r$), and the share of predictions that flip.
+The attribution is exact only for B-cos and PHC-BCos.}
+\label{tab:stabC}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{ll ccc c c}
+\toprule
+\textbf{Dataset} & \textbf{Variant} & Removal & Addition & Noise & $r$ & Flips (\%) \\
+\midrule
+\multirow{4}{*}{ogbg-molhiv} & Baseline & & & & & \\ & PHC & & & & & \\ & B-cos & & & & & \\ & \textbf{PHC-BCos} & & & & & \\
+\midrule
+\multirow{4}{*}{MUTAG} & Baseline & & & & & \\ & PHC & & & & & \\ & B-cos & & & & & \\ & \textbf{PHC-BCos} & & & & & \\
+\bottomrule
+\end{tabular}
+\end{table}

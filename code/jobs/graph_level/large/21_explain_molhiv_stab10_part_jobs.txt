@@ -1,0 +1,30 @@
+molhiv_s5_p0|python3 -u step82_stability_v3.py --dataset molhiv --seed 5 --part 0 --out experiments/molhiv_stab10
+frz_molhiv_s5_p0|python3 -u step107_stabfrozen_molhiv10.py --dataset molhiv --seed 5 --part 0
+molhiv_s5_p1|python3 -u step82_stability_v3.py --dataset molhiv --seed 5 --part 1 --out experiments/molhiv_stab10
+frz_molhiv_s5_p1|python3 -u step107_stabfrozen_molhiv10.py --dataset molhiv --seed 5 --part 1
+molhiv_s5_p2|python3 -u step82_stability_v3.py --dataset molhiv --seed 5 --part 2 --out experiments/molhiv_stab10
+frz_molhiv_s5_p2|python3 -u step107_stabfrozen_molhiv10.py --dataset molhiv --seed 5 --part 2
+molhiv_s6_p0|python3 -u step82_stability_v3.py --dataset molhiv --seed 6 --part 0 --out experiments/molhiv_stab10
+frz_molhiv_s6_p0|python3 -u step107_stabfrozen_molhiv10.py --dataset molhiv --seed 6 --part 0
+molhiv_s6_p1|python3 -u step82_stability_v3.py --dataset molhiv --seed 6 --part 1 --out experiments/molhiv_stab10
+frz_molhiv_s6_p1|python3 -u step107_stabfrozen_molhiv10.py --dataset molhiv --seed 6 --part 1
+molhiv_s6_p2|python3 -u step82_stability_v3.py --dataset molhiv --seed 6 --part 2 --out experiments/molhiv_stab10
+frz_molhiv_s6_p2|python3 -u step107_stabfrozen_molhiv10.py --dataset molhiv --seed 6 --part 2
+molhiv_s7_p0|python3 -u step82_stability_v3.py --dataset molhiv --seed 7 --part 0 --out experiments/molhiv_stab10
+frz_molhiv_s7_p0|python3 -u step107_stabfrozen_molhiv10.py --dataset molhiv --seed 7 --part 0
+molhiv_s7_p1|python3 -u step82_stability_v3.py --dataset molhiv --seed 7 --part 1 --out experiments/molhiv_stab10
+frz_molhiv_s7_p1|python3 -u step107_stabfrozen_molhiv10.py --dataset molhiv --seed 7 --part 1
+molhiv_s7_p2|python3 -u step82_stability_v3.py --dataset molhiv --seed 7 --part 2 --out experiments/molhiv_stab10
+frz_molhiv_s7_p2|python3 -u step107_stabfrozen_molhiv10.py --dataset molhiv --seed 7 --part 2
+molhiv_s8_p0|python3 -u step82_stability_v3.py --dataset molhiv --seed 8 --part 0 --out experiments/molhiv_stab10
+frz_molhiv_s8_p0|python3 -u step107_stabfrozen_molhiv10.py --dataset molhiv --seed 8 --part 0
+molhiv_s8_p1|python3 -u step82_stability_v3.py --dataset molhiv --seed 8 --part 1 --out experiments/molhiv_stab10
+frz_molhiv_s8_p1|python3 -u step107_stabfrozen_molhiv10.py --dataset molhiv --seed 8 --part 1
+molhiv_s8_p2|python3 -u step82_stability_v3.py --dataset molhiv --seed 8 --part 2 --out experiments/molhiv_stab10
+frz_molhiv_s8_p2|python3 -u step107_stabfrozen_molhiv10.py --dataset molhiv --seed 8 --part 2
+molhiv_s9_p0|python3 -u step82_stability_v3.py --dataset molhiv --seed 9 --part 0 --out experiments/molhiv_stab10
+frz_molhiv_s9_p0|python3 -u step107_stabfrozen_molhiv10.py --dataset molhiv --seed 9 --part 0
+molhiv_s9_p1|python3 -u step82_stability_v3.py --dataset molhiv --seed 9 --part 1 --out experiments/molhiv_stab10
+frz_molhiv_s9_p1|python3 -u step107_stabfrozen_molhiv10.py --dataset molhiv --seed 9 --part 1
+molhiv_s9_p2|python3 -u step82_stability_v3.py --dataset molhiv --seed 9 --part 2 --out experiments/molhiv_stab10
+frz_molhiv_s9_p2|python3 -u step107_stabfrozen_molhiv10.py --dataset molhiv --seed 9 --part 2

@@ -1,0 +1,1 @@
+report|python3 -u step88_flickr.py --stage report

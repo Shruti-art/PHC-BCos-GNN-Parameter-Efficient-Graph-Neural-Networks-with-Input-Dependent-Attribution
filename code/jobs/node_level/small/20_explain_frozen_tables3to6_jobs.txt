@@ -1,0 +1,30 @@
+node_GCN_Cora|python3 -u step110_node_fid.py --backbone GCN --datasets Cora --out experiments/frozen_tables3to6/node --tag Cora
+feat_GCN_Cora|python3 -u step110_feature_fid.py --backbone GCN --datasets Cora --threads 2 --out experiments/frozen_tables3to6/feat --dump experiments/frozen_tables3to6/feat/per_seed --tag Cora
+node_GCN_CiteSeer|python3 -u step110_node_fid.py --backbone GCN --datasets CiteSeer --out experiments/frozen_tables3to6/node --tag CiteSeer
+feat_GCN_CiteSeer|python3 -u step110_feature_fid.py --backbone GCN --datasets CiteSeer --threads 2 --out experiments/frozen_tables3to6/feat --dump experiments/frozen_tables3to6/feat/per_seed --tag CiteSeer
+node_GCN_PubMed|python3 -u step110_node_fid.py --backbone GCN --datasets PubMed --out experiments/frozen_tables3to6/node --tag PubMed
+feat_GCN_PubMed|python3 -u step110_feature_fid.py --backbone GCN --datasets PubMed --threads 2 --out experiments/frozen_tables3to6/feat --dump experiments/frozen_tables3to6/feat/per_seed --tag PubMed
+node_GCN_Cornell|python3 -u step110_node_fid.py --backbone GCN --datasets Cornell --out experiments/frozen_tables3to6/node --tag Cornell
+feat_GCN_Cornell|python3 -u step110_feature_fid.py --backbone GCN --datasets Cornell --threads 2 --out experiments/frozen_tables3to6/feat --dump experiments/frozen_tables3to6/feat/per_seed --tag Cornell
+node_GCN_Texas|python3 -u step110_node_fid.py --backbone GCN --datasets Texas --out experiments/frozen_tables3to6/node --tag Texas
+feat_GCN_Texas|python3 -u step110_feature_fid.py --backbone GCN --datasets Texas --threads 2 --out experiments/frozen_tables3to6/feat --dump experiments/frozen_tables3to6/feat/per_seed --tag Texas
+node_SAGE_Cora|python3 -u step110_node_fid.py --backbone SAGE --datasets Cora --out experiments/frozen_tables3to6/node --tag Cora
+feat_SAGE_Cora|python3 -u step110_feature_fid.py --backbone SAGE --datasets Cora --threads 2 --out experiments/frozen_tables3to6/feat --dump experiments/frozen_tables3to6/feat/per_seed --tag Cora
+node_SAGE_CiteSeer|python3 -u step110_node_fid.py --backbone SAGE --datasets CiteSeer --out experiments/frozen_tables3to6/node --tag CiteSeer
+feat_SAGE_CiteSeer|python3 -u step110_feature_fid.py --backbone SAGE --datasets CiteSeer --threads 2 --out experiments/frozen_tables3to6/feat --dump experiments/frozen_tables3to6/feat/per_seed --tag CiteSeer
+node_SAGE_PubMed|python3 -u step110_node_fid.py --backbone SAGE --datasets PubMed --out experiments/frozen_tables3to6/node --tag PubMed
+feat_SAGE_PubMed|python3 -u step110_feature_fid.py --backbone SAGE --datasets PubMed --threads 2 --out experiments/frozen_tables3to6/feat --dump experiments/frozen_tables3to6/feat/per_seed --tag PubMed
+node_SAGE_Cornell|python3 -u step110_node_fid.py --backbone SAGE --datasets Cornell --out experiments/frozen_tables3to6/node --tag Cornell
+feat_SAGE_Cornell|python3 -u step110_feature_fid.py --backbone SAGE --datasets Cornell --threads 2 --out experiments/frozen_tables3to6/feat --dump experiments/frozen_tables3to6/feat/per_seed --tag Cornell
+node_SAGE_Texas|python3 -u step110_node_fid.py --backbone SAGE --datasets Texas --out experiments/frozen_tables3to6/node --tag Texas
+feat_SAGE_Texas|python3 -u step110_feature_fid.py --backbone SAGE --datasets Texas --threads 2 --out experiments/frozen_tables3to6/feat --dump experiments/frozen_tables3to6/feat/per_seed --tag Texas
+node_GAT_Cora|python3 -u step110_node_fid.py --backbone GAT --datasets Cora --out experiments/frozen_tables3to6/node --tag Cora
+feat_GAT_Cora|python3 -u step110_feature_fid.py --backbone GAT --datasets Cora --threads 2 --out experiments/frozen_tables3to6/feat --dump experiments/frozen_tables3to6/feat/per_seed --tag Cora
+node_GAT_CiteSeer|python3 -u step110_node_fid.py --backbone GAT --datasets CiteSeer --out experiments/frozen_tables3to6/node --tag CiteSeer
+feat_GAT_CiteSeer|python3 -u step110_feature_fid.py --backbone GAT --datasets CiteSeer --threads 2 --out experiments/frozen_tables3to6/feat --dump experiments/frozen_tables3to6/feat/per_seed --tag CiteSeer
+node_GAT_PubMed|python3 -u step110_node_fid.py --backbone GAT --datasets PubMed --out experiments/frozen_tables3to6/node --tag PubMed
+feat_GAT_PubMed|python3 -u step110_feature_fid.py --backbone GAT --datasets PubMed --threads 2 --out experiments/frozen_tables3to6/feat --dump experiments/frozen_tables3to6/feat/per_seed --tag PubMed
+node_GAT_Cornell|python3 -u step110_node_fid.py --backbone GAT --datasets Cornell --out experiments/frozen_tables3to6/node --tag Cornell
+feat_GAT_Cornell|python3 -u step110_feature_fid.py --backbone GAT --datasets Cornell --threads 2 --out experiments/frozen_tables3to6/feat --dump experiments/frozen_tables3to6/feat/per_seed --tag Cornell
+node_GAT_Texas|python3 -u step110_node_fid.py --backbone GAT --datasets Texas --out experiments/frozen_tables3to6/node --tag Texas
+feat_GAT_Texas|python3 -u step110_feature_fid.py --backbone GAT --datasets Texas --threads 2 --out experiments/frozen_tables3to6/feat --dump experiments/frozen_tables3to6/feat/per_seed --tag Texas

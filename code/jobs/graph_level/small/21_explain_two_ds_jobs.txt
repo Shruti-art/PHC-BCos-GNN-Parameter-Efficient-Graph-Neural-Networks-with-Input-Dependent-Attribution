@@ -1,0 +1,15 @@
+MUTAG_s42_Baseline|python3 -u step80_two_ds.py --dataset MUTAG --seed 42 --model Baseline
+MUTAG_s7_Baseline|python3 -u step80_two_ds.py --dataset MUTAG --seed 7 --model Baseline
+MUTAG_s123_Baseline|python3 -u step80_two_ds.py --dataset MUTAG --seed 123 --model Baseline
+MUTAG_s999_Baseline|python3 -u step80_two_ds.py --dataset MUTAG --seed 999 --model Baseline
+MUTAG_s2024_Baseline|python3 -u step80_two_ds.py --dataset MUTAG --seed 2024 --model Baseline
+MUTAG_s42_BCOS|python3 -u step80_two_ds.py --dataset MUTAG --seed 42 --model BCOS
+MUTAG_s7_BCOS|python3 -u step80_two_ds.py --dataset MUTAG --seed 7 --model BCOS
+MUTAG_s123_BCOS|python3 -u step80_two_ds.py --dataset MUTAG --seed 123 --model BCOS
+MUTAG_s999_BCOS|python3 -u step80_two_ds.py --dataset MUTAG --seed 999 --model BCOS
+MUTAG_s2024_BCOS|python3 -u step80_two_ds.py --dataset MUTAG --seed 2024 --model BCOS
+MUTAG_s42_PHC-BCOS|python3 -u step80_two_ds.py --dataset MUTAG --seed 42 --model PHC-BCOS
+MUTAG_s7_PHC-BCOS|python3 -u step80_two_ds.py --dataset MUTAG --seed 7 --model PHC-BCOS
+MUTAG_s123_PHC-BCOS|python3 -u step80_two_ds.py --dataset MUTAG --seed 123 --model PHC-BCOS
+MUTAG_s999_PHC-BCOS|python3 -u step80_two_ds.py --dataset MUTAG --seed 999 --model PHC-BCOS
+MUTAG_s2024_PHC-BCOS|python3 -u step80_two_ds.py --dataset MUTAG --seed 2024 --model PHC-BCOS

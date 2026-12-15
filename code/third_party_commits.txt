@@ -1,0 +1,2 @@
+GraphSHAP-IQ https://github.com/FFmgll/GraphSHAP-IQ.git 6756d9597971f3b27796017f7165224834636ec4
+IDEA https://github.com/Esperanto-mega/IDEA.git 2dfd338c5434f5ed5a1e95ce5c25744ab1d54648

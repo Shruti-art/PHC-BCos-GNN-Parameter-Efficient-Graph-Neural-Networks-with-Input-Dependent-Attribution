@@ -1,0 +1,5 @@
+train_molhiv_s0|python3 -u step82_stability_v3.py --dataset molhiv --seed 0 --train
+train_molhiv_s1|python3 -u step82_stability_v3.py --dataset molhiv --seed 1 --train
+train_molhiv_s2|python3 -u step82_stability_v3.py --dataset molhiv --seed 2 --train
+train_molhiv_s3|python3 -u step82_stability_v3.py --dataset molhiv --seed 3 --train
+train_molhiv_s4|python3 -u step82_stability_v3.py --dataset molhiv --seed 4 --train

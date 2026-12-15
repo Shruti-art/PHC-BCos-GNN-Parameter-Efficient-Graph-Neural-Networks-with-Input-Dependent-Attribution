@@ -1,0 +1,3 @@
+train_link_gcn|mkdir -p $PHC_ROOT/small_benchmarks/Link-prediction && cd $PHC_ROOT/small_benchmarks/Link-prediction && python3 -u $PHC_ROOT/experiments/orig_code/link/gcn.py && mv -T results-gcn-link-merged-final-simple-skip-fidelity gcn1-result
+train_link_sage|mkdir -p $PHC_ROOT/small_benchmarks/Link-prediction && cd $PHC_ROOT/small_benchmarks/Link-prediction && python3 -u $PHC_ROOT/experiments/orig_code/link/graphSAGE.py && mv -T results-graphsage-link-merged-final-checkpoints gs-gs1-result
+train_link_gat|cd $PHC_ROOT/additional-eval/link-level && python3 -u link_gat_train.py --stage train --code $PHC_ROOT/experiments/orig_code/link/gat.py

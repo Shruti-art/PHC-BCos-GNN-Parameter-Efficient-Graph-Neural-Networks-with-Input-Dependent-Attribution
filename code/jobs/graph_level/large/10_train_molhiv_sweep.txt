@@ -1,0 +1,3 @@
+sweep_GCN|cd $PHC_ROOT/additional-eval/ogbg-level && python3 -u ogbg_experiments.py --stage train --backbone GCN
+sweep_GAT|cd $PHC_ROOT/additional-eval/ogbg-level && python3 -u ogbg_experiments.py --stage train --backbone GAT
+sweep_GraphSAGE|cd $PHC_ROOT/additional-eval/ogbg-level && python3 -u ogbg_experiments.py --stage train --backbone GraphSAGE

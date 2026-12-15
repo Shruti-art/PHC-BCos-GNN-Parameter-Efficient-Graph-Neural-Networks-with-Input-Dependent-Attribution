@@ -1,0 +1,15 @@
+train_Baseline_s42|python3 -u step109_train_proteins.py --model Baseline --seed 42
+train_BCOS_s42|python3 -u step109_train_proteins.py --model BCOS --seed 42
+train_PHC-BCOS_s42|python3 -u step109_train_proteins.py --model PHC-BCOS --seed 42
+train_Baseline_s7|python3 -u step109_train_proteins.py --model Baseline --seed 7
+train_BCOS_s7|python3 -u step109_train_proteins.py --model BCOS --seed 7
+train_PHC-BCOS_s7|python3 -u step109_train_proteins.py --model PHC-BCOS --seed 7
+train_Baseline_s123|python3 -u step109_train_proteins.py --model Baseline --seed 123
+train_BCOS_s123|python3 -u step109_train_proteins.py --model BCOS --seed 123
+train_PHC-BCOS_s123|python3 -u step109_train_proteins.py --model PHC-BCOS --seed 123
+train_Baseline_s999|python3 -u step109_train_proteins.py --model Baseline --seed 999
+train_BCOS_s999|python3 -u step109_train_proteins.py --model BCOS --seed 999
+train_PHC-BCOS_s999|python3 -u step109_train_proteins.py --model PHC-BCOS --seed 999
+train_Baseline_s2024|python3 -u step109_train_proteins.py --model Baseline --seed 2024
+train_BCOS_s2024|python3 -u step109_train_proteins.py --model BCOS --seed 2024
+train_PHC-BCOS_s2024|python3 -u step109_train_proteins.py --model PHC-BCOS --seed 2024
