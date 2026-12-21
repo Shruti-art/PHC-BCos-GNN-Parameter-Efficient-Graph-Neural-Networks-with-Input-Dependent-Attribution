@@ -49,6 +49,7 @@ Each job line is `name|command`, run from `code/` by `run_jobs.py`.
 | Table II (ogbn-arxiv) | `python3 step104b_arxiv_stab_tables.py` |
 | Table II (ogbg-molhiv) | `python3 step90b_combined.py` |
 | Table II (ogbg-molhiv, 10 seeds) | `python3 step107c_molhiv_stab10_tables.py` |
+| Table S10 | `python3 step66_ogbg_nobudget.py --stage report` |
 | Table II (MUTAG, 10 seeds) | `python3 step100f_mutag10_tables.py` |
 | Table II (Fid columns) | `cd experiments && python3 ../tables/make_stability_fid_orig_rm.py` |
 | Table S5 | `python3 step80_two_ds.py --summarize` |
